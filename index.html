@@ -3,46 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A password generator website">
-    <meta name="Author" content="Captone Team group 3">
-    <title>Generator</title>
+    <title>PassSpark</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+     <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
 </head>
-<header>
-    <h1>Generator</h1>
-</header>
 <body>
-    <main>
-        <h2>Instantly Generate strong, secure passwords</h2>
-        <p class="info">Protect your accounts with Generator's free password generator.
-            Whether you  are setting up a new account or updating on old one, generate strong, unique
+    <header class="head">
+         
+        <h3 class="logo"><i class="ph ph-lightning"></i>PassSpark   </h3>
+        <h3 class="l"> ...create unshakeable passwords to make you SPARK</h3>
+        <!-- <div class="head-1">
+            <a href="">Contact</a>
+            <a href=""> Pricing</a>
+            <a href=""> About us</a>
+        </div>
+        </div>
+        <div class="head-2">
+        <a href="login.html" class="log"> Login</a>
+        <i class="ph ph-list list"></i>
+        </div> -->
+    </header>
+    <section class="hero">
+    <div class="hero-section">
+        <h1> Having problem setting an unshakeable password?
+            Spark with a stronger one.
+        </h1>
+        <h2> Instantly create strong, secure password to protect your accounts with PassSpark password generator.
+            Whether you are setting up a new account or updating an old one, generate strong, unique
              passwords in seconds- no account required.
-        </p>
-
-        <div class="box">
+        </h2>
+    </div>
+    <div class="overall">
+    <div class="box">
+        <div class="input">
             <input type="password" id="password" class="first-input">
-            <!-- space for the indication icon -->
-             <p id="indicate"></p>
-        </div>
-
-        <div>
-            <p>password</p>
-
-            <p>passphrase </p>
-        </div>
-    
-           <div>
-              <input type="number" step="1" min="0" max="100" id="number" class="second-input">
-            <p>Character length:</p>
-           </div>
-          
-           <div>
-               <input type="checkbox">
+            <i class="ph ph-eye show"></i>
+            </div>
+            <i class="ph ph-eye-slash hide"></i>
+            <i class="ph ph-cube cube"></i>
+    </div>
+    <div class="pass-info">
+        <p> Password strength: Strong</p>
+        <p>Estimated crack time: Centuries</p>
+    </div>
+    <div class="pass-choose">
+        <div class="choose-main">
+        <input type="number" class="number-input" value="12">
+         <p>Character length: 12 </p>
+         </div>
+         <div class="copy">
+         <button>Copy <i class="ph ph-copy"></i></button>
+         </div>
+    </div>
+    <div class="pass-conc">
+        <label class="label">
+        <input type="checkbox">
             <p>A-Z</p>
+            </label>
+        <label class="label">
+        <input type="checkbox">
+         <p>a-z</p>
+            </label>
+        <label class="label">
             <input type="checkbox">
             <p>0-9</p>
-            <input type="checkbox">
-           </div>
-         
-    </main>
+            </label>
+        <label class="label">
+        <input type="checkbox">
+         <p>.!#$&*</p>
+            </label>
+            
+    </div>
+    </div>
+    <div class="whys">
+    <h3> Why PassSpark?</h3>
+    <div class="why-1">
+        <div><i class="ph-fill ph-lock"></i></div>
+        <div> 
+           <h2>Private</h2>
+           <p> Passwords are made in your browser. This site doesn't save them 
+            over the network to a server. Hence your password cannot be discovered or 
+            cracked by hackers in centuries to come.
+           </p>
+        </div>
+    </div>
+    <div class="why-2">
+    <div class="why-2-text">
+        <!-- <i class="ph-fill ph-lightning light"></i> -->
+        <h2> Fast </h2>
+        <p> Regenerate new passwords easily and quickly as soon as you change setting.
+            You don't have to click our regenerate button and wait for ages before a new 
+            password is provided.
+        </p>
+    </div>
+    <div><i class="ph-fill ph-lightning"></i></div>
+    </div>
+    <div class="why-3">
+    <img src="passs.png">
+    <div>
+        <h2> Customize password strength </h2>
+        <p> Choose exactly how strong you want your passwords to be. 
+            Set the character length and fine-tune complexity by enabling 
+            or disabling uppercase letters, lowercase letters, numbers and symbols.
+        </p>
+    </div>
+    </div>
+    </div>
+    </section>
 </body>
 </html>
